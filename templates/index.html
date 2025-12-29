@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini E-Commerce</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Mini E-Commerce Store</h1>
+<p>Select products and add them to your cart.</p>
+
+<div class="products">
+  {% for p in products %}
+    <div class="card">
+      <h3>{{ p.name }}</h3>
+      <p>₹{{ p.price }}</p>
+      <a href="/add/{{ p.id }}">Add to Cart</a>
+    </div>
+  {% endfor %}
+</div>
+
+<br>
+<a href="/cart">🛒 View Cart</a>
+
+
+</body>
+</html>
